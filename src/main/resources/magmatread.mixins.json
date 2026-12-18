@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hariporter.magmatread.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MagmaStepMixin",
+    "FrostWalkerDamageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
